@@ -1,0 +1,831 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MoonLit Café — Where Every Moment Glows</title>
+    <meta
+      name="description"
+      content="Escape the ordinary at MoonLit Café. Discover crafted coffee, freshly baked desserts, serene evening ambience, and effortless table reservations."
+    />
+    <meta name="robots" content="index, follow" />
+    <link rel="canonical" id="canonical-link" href="" />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="MoonLit Café" />
+    <meta property="og:title" content="MoonLit Café — Where Every Moment Glows" />
+    <meta
+      property="og:description"
+      content="Escape the ordinary at MoonLit Café. Discover crafted coffee, freshly baked desserts, serene evening ambience, and effortless table reservations."
+    />
+    <meta property="og:image" content="./src/assets/images/hero_moonlit_interior_1797574199821.jpg" />
+    <meta property="og:url" id="og-url-meta" content="" />
+
+    <!-- Twitter / X Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="MoonLit Café — Where Every Moment Glows" />
+    <meta
+      name="twitter:description"
+      content="Escape the ordinary at MoonLit Café. Discover crafted coffee, freshly baked desserts, serene evening ambience, and effortless table reservations."
+    />
+    <meta name="twitter:image" content="./src/assets/images/hero_moonlit_interior_1797574199821.jpg" />
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="./assets/aistudio/image_fa6f9b02.png" />
+
+    <!-- Google Fonts: Cormorant Garamond + DM Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="./css/style.css" />
+
+    <!-- Structured Data (hydrated dynamically from CAFE_CONFIG in js/script.js) -->
+    <script type="application/ld+json" id="cafe-schema">
+      {
+        "@context": "https://schema.org",
+        "@type": "CafeOrCoffeeShop",
+        "name": "MoonLit Café",
+        "description": "An intimate evening sanctuary for crafted coffee, freshly baked desserts, and unhurried conversations.",
+        "servesCuisine": ["Coffee", "Desserts", "Artisanal Café Fare"]
+      }
+    </script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <!-- SECTION A: NAVIGATION -->
+    <header class="site-header" id="site-header" data-nav-theme="hero">
+      <div class="container header-inner">
+        <a href="#home" class="brand-link" aria-label="MoonLit Café Home">
+          <img
+            src="./assets/aistudio/image_fa6f9b02.png"
+            alt="MoonLit Café"
+            class="brand-logo"
+            width="120"
+            height="48"
+          />
+        </a>
+
+        <nav class="primary-nav" aria-label="Primary Navigation">
+          <ul class="nav-list">
+            <li><a href="#home" class="nav-link">Home</a></li>
+            <li><a href="#story" class="nav-link">Our Story</a></li>
+            <li><a href="#menu" class="nav-link">Menu</a></li>
+            <li><a href="#gallery" class="nav-link">Gallery</a></li>
+            <li><a href="#contact" class="nav-link">Contact</a></li>
+          </ul>
+        </nav>
+
+        <div class="header-actions">
+          <a href="#reserve" class="btn btn-primary btn-sm nav-cta">Reserve a Table</a>
+          <button
+            type="button"
+            class="mobile-menu-toggle"
+            id="mobile-menu-toggle"
+            aria-label="Open navigation menu"
+            aria-expanded="false"
+            aria-controls="mobile-drawer"
+          >
+            <span class="hamburger-line"></span>
+            <span class="hamburger-line"></span>
+            <span class="hamburger-line"></span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-drawer" id="mobile-drawer" aria-hidden="true" role="dialog" aria-label="Mobile Navigation">
+      <div class="mobile-drawer-backdrop" data-close-drawer></div>
+      <div class="mobile-drawer-panel">
+        <div class="mobile-drawer-header">
+          <img
+            src="./assets/aistudio/image_fa6f9b02.png"
+            alt="MoonLit Café"
+            class="brand-logo brand-logo--dark-surface"
+            width="110"
+            height="44"
+          />
+          <button
+            type="button"
+            class="drawer-close-btn"
+            id="mobile-drawer-close"
+            aria-label="Close navigation menu"
+          >
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+              <path d="M18 6L6 18M6 6l12 12" />
+            </svg>
+          </button>
+        </div>
+        <nav aria-label="Mobile Menu">
+          <ul class="mobile-nav-list">
+            <li><a href="#home" class="mobile-nav-link" data-drawer-link>Home</a></li>
+            <li><a href="#story" class="mobile-nav-link" data-drawer-link>Our Story</a></li>
+            <li><a href="#menu" class="mobile-nav-link" data-drawer-link>Menu</a></li>
+            <li><a href="#gallery" class="mobile-nav-link" data-drawer-link>Gallery</a></li>
+            <li><a href="#contact" class="mobile-nav-link" data-drawer-link>Contact</a></li>
+          </ul>
+        </nav>
+        <div class="mobile-drawer-footer">
+          <a href="#reserve" class="btn btn-primary btn-full" data-drawer-link>Reserve a Table</a>
+          <p class="mobile-drawer-tagline">Where Every Moment Glows.</p>
+        </div>
+      </div>
+    </div>
+
+    <main id="main-content">
+      <!-- SECTION B: HERO EXPERIENCE -->
+      <section class="hero section-dark" id="home" data-header-section="hero">
+        <div class="hero-media">
+          <img
+            src="./src/assets/images/hero_moonlit_interior_1797574199821.jpg"
+            alt="Warmly lit evening interior of MoonLit Café with dark walnut tables, glowing pendant lamps, and fresh cappuccino"
+            class="hero-image"
+            referrerpolicy="no-referrer"
+            fetchpriority="high"
+          />
+          <div class="hero-scrim" aria-hidden="true"></div>
+        </div>
+
+        <div class="container hero-content">
+          <p class="eyebrow hero-animate">An Experience Beyond Coffee</p>
+          <h1 class="hero-title hero-animate">
+            Escape the Ordinary.<br />Stay for the Moments.
+          </h1>
+          <p class="hero-subtitle hero-animate">
+            Discover a little world of warmth, beautiful flavours, and unforgettable conversations at MoonLit Café.
+          </p>
+          <div class="hero-actions hero-animate">
+            <a href="#reserve" class="btn btn-primary">Reserve Your Table</a>
+            <a href="#menu" class="btn btn-outline-light">Explore Our Menu</a>
+          </div>
+        </div>
+
+        <a href="#story" class="scroll-indicator" aria-label="Scroll to Our Story">
+          <span class="scroll-indicator-label">Scroll</span>
+          <span class="scroll-indicator-line" aria-hidden="true"></span>
+        </a>
+      </section>
+
+      <!-- SECTION C: BRAND INTRODUCTION -->
+      <section class="section section-ivory" id="story" data-header-section="ivory">
+        <div class="container">
+          <div class="split-grid story-grid">
+            <div class="story-media reveal">
+              <div class="media-frame media-frame--4-3">
+                <img
+                  src="./src/assets/images/story_evening_lounge_1797574201990.jpg"
+                  alt="Intimate wooden café table lit by a warm brass lamp with handmade ceramic espresso cups"
+                  loading="lazy"
+                  referrerpolicy="no-referrer"
+                />
+              </div>
+            </div>
+
+            <div class="story-copy reveal">
+              <p class="eyebrow eyebrow--dark">Our Philosophy · Find Your Little Escape</p>
+              <h2 class="section-title">A Little More Than Just a Café.</h2>
+              <p class="lead-quote">“Some moments deserve more than ordinary.”</p>
+              <p class="body-text">
+                At MoonLit, we believe the best moments happen when time slows down. From your favourite cup of coffee to conversations that last longer than expected, every detail is designed to make you feel at home.
+              </p>
+              <div class="story-divider" aria-hidden="true"></div>
+              <p class="body-text body-text--muted">
+                Shaped by soft tungsten glow, tactile timber tables, and unhurried hospitality, our space invites you to linger well into the evening.
+              </p>
+              <a href="#atmosphere" class="text-link">
+                <span>Discover Our Story</span>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                  <path d="M5 12h14M13 6l6 6-6 6" />
+                </svg>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION D: SIGNATURE EXPERIENCE -->
+      <section class="section section-charcoal" id="experience" data-header-section="dark">
+        <div class="container">
+          <div class="section-header section-header--split reveal">
+            <div>
+              <p class="eyebrow">Signature Experience</p>
+              <h2 class="section-title section-title--light">Coffee, Conversations &amp; Moonlit Moments.</h2>
+            </div>
+            <p class="section-intro section-intro--light">
+              Every detail at MoonLit is composed around unhurried warmth—crafted pours, fresh bakes, and calm evening light.
+            </p>
+          </div>
+
+          <div class="experience-grid">
+            <article class="experience-card reveal">
+              <div class="experience-card-media media-frame media-frame--4-3">
+                <img
+                  src="./src/assets/images/signature_coffee_pour_1797574202614.jpg"
+                  alt="Barista pouring microfoam latte art into a matte ceramic cup"
+                  loading="lazy"
+                  referrerpolicy="no-referrer"
+                />
+              </div>
+              <div class="experience-card-body">
+                <span class="experience-index">01</span>
+                <h3 class="experience-title">Artisan Coffee</h3>
+                <p class="experience-desc">Carefully crafted coffee and beautiful flavours.</p>
+              </div>
+            </article>
+
+            <article class="experience-card reveal">
+              <div class="experience-card-media media-frame media-frame--4-3">
+                <img
+                  src="./src/assets/images/bakery_artisan_desserts_1797574203185.jpg"
+                  alt="Freshly plated artisanal tiramisu, brownie, and blueberry cheesecake"
+                  loading="lazy"
+                  referrerpolicy="no-referrer"
+                />
+              </div>
+              <div class="experience-card-body">
+                <span class="experience-index">02</span>
+                <h3 class="experience-title">Freshly Baked</h3>
+                <p class="experience-desc">Delicious bakery treats and fresh desserts.</p>
+              </div>
+            </article>
+
+            <article class="experience-card reveal">
+              <div class="experience-card-media media-frame media-frame--4-3">
+                <img
+                  src="./src/assets/images/hero_moonlit_interior_1797574199821.jpg"
+                  alt="Serene evening interior with warm ambient pendant lights"
+                  loading="lazy"
+                  referrerpolicy="no-referrer"
+                />
+              </div>
+              <div class="experience-card-body">
+                <span class="experience-index">03</span>
+                <h3 class="experience-title">Beautiful Ambience</h3>
+                <p class="experience-desc">A peaceful atmosphere for every occasion.</p>
+              </div>
+            </article>
+
+            <article class="experience-card reveal">
+              <div class="experience-card-media media-frame media-frame--4-3">
+                <img
+                  src="./src/assets/images/gallery_conversations_table_1797574202434.jpg"
+                  alt="Window-side evening café table set for unhurried conversation"
+                  loading="lazy"
+                  referrerpolicy="no-referrer"
+                />
+              </div>
+              <div class="experience-card-body">
+                <span class="experience-index">04</span>
+                <h3 class="experience-title">Memorable Moments</h3>
+                <p class="experience-desc">A welcoming place for friends, families, and conversations.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION E: SIGNATURE MENU -->
+      <section class="section section-ivory" id="menu" data-header-section="ivory">
+        <div class="container">
+          <div class="section-header section-header--centered reveal">
+            <p class="eyebrow eyebrow--dark">Curated Offerings</p>
+            <h2 class="section-title">Made to Be Savoured.</h2>
+            <p class="section-intro">
+              Thoughtfully selected flavours, beautifully prepared, and made to be enjoyed.
+            </p>
+          </div>
+
+          <div class="menu-controls reveal" role="tablist" aria-label="Menu categories" id="menu-filter-bar">
+            <button type="button" class="filter-tab is-active" data-category="all" aria-pressed="true">All</button>
+            <button type="button" class="filter-tab" data-category="Coffee" aria-pressed="false">Coffee</button>
+            <button type="button" class="filter-tab" data-category="Non-Coffee" aria-pressed="false">Non-Coffee</button>
+            <button type="button" class="filter-tab" data-category="Desserts" aria-pressed="false">Desserts</button>
+            <button type="button" class="filter-tab" data-category="Snacks" aria-pressed="false">Snacks</button>
+            <button type="button" class="filter-tab" data-category="Signature Specials" aria-pressed="false">Signature Specials</button>
+          </div>
+
+          <div class="menu-grid" id="menu-grid" aria-live="polite"></div>
+
+          <div class="menu-footer reveal">
+            <button type="button" class="btn btn-outline-dark" id="toggle-full-menu-btn" aria-expanded="false">
+              View Full Menu
+            </button>
+            <p class="menu-note">
+              Sample menu pricing shown in Indian Rupees (₹). Offerings and pricing can be tailored directly in the café configuration.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION F: SIGNATURE SPECIAL -->
+      <section class="section section-black" id="signature-special" data-header-section="dark">
+        <div class="container">
+          <div class="split-grid special-grid">
+            <div class="special-media reveal">
+              <div class="media-frame media-frame--3-4 special-frame">
+                <img
+                  src="./src/assets/images/signature_special_drink_1797574203833.jpg"
+                  alt="MoonLit Velvet Cold Brew in a fluted crystal glass topped with spiced cream"
+                  loading="lazy"
+                  referrerpolicy="no-referrer"
+                />
+              </div>
+            </div>
+
+            <div class="special-copy reveal">
+              <p class="eyebrow">House Signature · Evening Pour</p>
+              <h2 class="section-title section-title--light">Your Next Favourite Moment.</h2>
+              <p class="body-text body-text--light">
+                Meet the <strong>MoonLit Velvet Cold Brew</strong>—our slow-steeped evening signature finished with a cascade of softly spiced cream over dark ice in fluted crystal. Smooth, aromatic, and composed for quiet late-hour conversations.
+              </p>
+              <div class="special-meta">
+                <span>Signature Special</span>
+                <span aria-hidden="true">·</span>
+                <span>Chilled Glass</span>
+                <span aria-hidden="true">·</span>
+                <span class="tabular-price">₹310</span>
+              </div>
+              <div class="special-actions">
+                <a href="#reserve" class="btn btn-primary">Reserve a Table for Tonight</a>
+                <a href="#menu" class="btn btn-outline-light" id="jump-to-specials-btn">See All Specials</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION G: GALLERY -->
+      <section class="section section-charcoal" id="gallery" data-header-section="dark">
+        <div class="container">
+          <div class="section-header section-header--split reveal">
+            <div>
+              <p class="eyebrow">Visual Journal</p>
+              <h2 class="section-title section-title--light">Moments at MoonLit.</h2>
+            </div>
+            <p class="section-intro section-intro--light">
+              A glimpse into warm evening light, crafted pours, fresh bakes, and unhurried tables. Select any photograph to view closer.
+            </p>
+          </div>
+
+          <div class="gallery-grid" id="gallery-grid"></div>
+        </div>
+      </section>
+
+      <!-- SECTION H: OUR ATMOSPHERE -->
+      <section class="atmosphere section-black" id="atmosphere" data-header-section="dark">
+        <div class="atmosphere-media">
+          <img
+            src="./src/assets/images/gallery_conversations_table_1797574202434.jpg"
+            alt="Evening window table inside MoonLit Café overlooking twilight streets"
+            loading="lazy"
+            referrerpolicy="no-referrer"
+          />
+          <div class="atmosphere-scrim" aria-hidden="true"></div>
+        </div>
+
+        <div class="container atmosphere-content reveal">
+          <p class="eyebrow">The Space</p>
+          <h2 class="section-title section-title--light">Your Space. Your Moments.</h2>
+          <p class="atmosphere-lead">
+            Whether it is a peaceful mid-afternoon coffee break, catching up with old friends, an unhurried casual meeting, or quiet evening conversations over something sweet—MoonLit holds space for the moments you remember long after the last sip.
+          </p>
+          <div class="atmosphere-pillars">
+            <span>Peaceful Coffee Breaks</span>
+            <span aria-hidden="true">·</span>
+            <span>Catching Up With Friends</span>
+            <span aria-hidden="true">·</span>
+            <span>Casual Meetings</span>
+            <span aria-hidden="true">·</span>
+            <span>Evening Conversations</span>
+            <span aria-hidden="true">·</span>
+            <span>Sweet Moments</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION I: TABLE RESERVATION -->
+      <section class="section section-ivory" id="reserve" data-header-section="ivory">
+        <div class="container">
+          <div class="reservation-layout">
+            <div class="reservation-intro reveal">
+              <p class="eyebrow eyebrow--dark">Table Reservations</p>
+              <h2 class="section-title">Your Table Is Waiting.</h2>
+              <p class="body-text">
+                Make your next visit a little more special. Reserve your favourite spot at MoonLit.
+              </p>
+
+              <div class="reservation-guidance">
+                <h3 class="guidance-title">How WhatsApp Reservations Work</h3>
+                <ul class="guidance-list">
+                  <li>
+                    <span class="guidance-step">01.</span>
+                    <span>Complete your preferred date, time, and guest count below.</span>
+                  </li>
+                  <li>
+                    <span class="guidance-step">02.</span>
+                    <span>Your request opens in WhatsApp with all details prefilled—simply tap <strong>Send</strong>.</span>
+                  </li>
+                  <li>
+                    <span class="guidance-step">03.</span>
+                    <span>Your reservation is confirmed only once our café team replies to your WhatsApp message.</span>
+                  </li>
+                </ul>
+              </div>
+
+              <div class="alt-whatsapp-box">
+                <p class="alt-whatsapp-label">Prefer a direct message instead?</p>
+                <a
+                  href="#"
+                  class="btn btn-outline-dark"
+                  id="direct-whatsapp-btn"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Chat on WhatsApp
+                </a>
+              </div>
+            </div>
+
+            <div class="reservation-card reveal">
+              <form id="reservation-form" novalidate aria-describedby="form-policy-note">
+                <div class="form-grid">
+                  <div class="form-field form-field--full">
+                    <label for="res-name" class="form-label">Customer Name <span aria-hidden="true">*</span></label>
+                    <input
+                      type="text"
+                      id="res-name"
+                      name="name"
+                      class="form-input"
+                      placeholder="Your full name"
+                      autocomplete="name"
+                      required
+                    />
+                    <p class="field-error" id="res-name-error" role="alert"></p>
+                  </div>
+
+                  <div class="form-field">
+                    <label for="res-phone" class="form-label">WhatsApp / Mobile Number <span aria-hidden="true">*</span></label>
+                    <input
+                      type="tel"
+                      id="res-phone"
+                      name="phone"
+                      class="form-input"
+                      placeholder="+91 98765 43210"
+                      autocomplete="tel"
+                      required
+                    />
+                    <p class="field-error" id="res-phone-error" role="alert"></p>
+                  </div>
+
+                  <div class="form-field">
+                    <label for="res-email" class="form-label">Email Address <span class="label-optional">(Optional)</span></label>
+                    <input
+                      type="email"
+                      id="res-email"
+                      name="email"
+                      class="form-input"
+                      placeholder="you@example.com"
+                      autocomplete="email"
+                    />
+                    <p class="field-error" id="res-email-error" role="alert"></p>
+                  </div>
+
+                  <div class="form-field">
+                    <label for="res-date" class="form-label">Reservation Date <span aria-hidden="true">*</span></label>
+                    <input
+                      type="date"
+                      id="res-date"
+                      name="date"
+                      class="form-input"
+                      required
+                    />
+                    <p class="field-error" id="res-date-error" role="alert"></p>
+                  </div>
+
+                  <div class="form-field">
+                    <label for="res-time" class="form-label">Preferred Time <span aria-hidden="true">*</span></label>
+                    <select id="res-time" name="time" class="form-input" required>
+                      <option value="">Select a time slot</option>
+                    </select>
+                    <p class="field-error" id="res-time-error" role="alert"></p>
+                  </div>
+
+                  <div class="form-field form-field--full">
+                    <label for="res-guests" class="form-label">Number of Guests <span aria-hidden="true">*</span></label>
+                    <select id="res-guests" name="guests" class="form-input" required>
+                      <option value="">Select guest count</option>
+                    </select>
+                    <p class="field-error" id="res-guests-error" role="alert"></p>
+                  </div>
+
+                  <div class="form-field form-field--full">
+                    <label for="res-notes" class="form-label">Special Requests <span class="label-optional">(Optional)</span></label>
+                    <textarea
+                      id="res-notes"
+                      name="notes"
+                      class="form-input form-textarea"
+                      rows="3"
+                      placeholder="Window seating, celebration note, or seating preference"
+                    ></textarea>
+                  </div>
+                </div>
+
+                <p class="form-policy-note" id="form-policy-note">
+                  Submitting opens WhatsApp with your request prefilled. Reservation is finalized only upon reply from MoonLit Café.
+                </p>
+
+                <button type="submit" class="btn btn-primary btn-full" id="reserve-submit-btn">
+                  Confirm Reservation on WhatsApp
+                </button>
+              </form>
+
+              <div class="reservation-handoff" id="reservation-handoff" hidden aria-live="polite">
+                <div class="handoff-header">
+                  <span class="handoff-check" aria-hidden="true">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                      <path d="M20 6L9 17l-5-5" />
+                    </svg>
+                  </span>
+                  <h3 class="handoff-title">Reservation Request Prepared</h3>
+                </div>
+                <p class="handoff-notice">
+                  WhatsApp has been prepared with your details. Please tap <strong>Send</strong> inside WhatsApp—your table is confirmed only after our team responds.
+                </p>
+                <div class="handoff-summary" id="handoff-summary"></div>
+                <div class="handoff-actions">
+                  <a
+                    href="#"
+                    id="handoff-whatsapp-link"
+                    class="btn btn-primary"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    Open WhatsApp Now
+                  </a>
+                  <button type="button" class="btn btn-outline-dark" id="handoff-edit-btn">
+                    Edit Request
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION J: CUSTOMER TESTIMONIALS -->
+      <section class="section section-beige" id="testimonials" data-header-section="ivory">
+        <div class="container">
+          <div class="section-header section-header--centered reveal">
+            <p class="eyebrow eyebrow--dark">Guest Notes · Sample Impressions</p>
+            <h2 class="section-title">Words That Warm Our Hearts.</h2>
+          </div>
+
+          <div class="testimonials-grid" id="testimonials-grid"></div>
+        </div>
+      </section>
+
+      <!-- SECTION K: LOCATION & CONTACT -->
+      <section class="section section-charcoal" id="contact" data-header-section="dark">
+        <div class="container">
+          <div class="contact-layout">
+            <div class="contact-details reveal">
+              <p class="eyebrow">Visit Us</p>
+              <h2 class="section-title section-title--light">Find Your Way to MoonLit.</h2>
+
+              <dl class="contact-list">
+                <div class="contact-row">
+                  <dt>Address</dt>
+                  <dd id="contact-address"></dd>
+                </div>
+                <div class="contact-row">
+                  <dt>Opening Hours</dt>
+                  <dd id="contact-hours"></dd>
+                </div>
+                <div class="contact-row">
+                  <dt>Phone</dt>
+                  <dd><a href="#" id="contact-phone-link" class="inline-link"></a></dd>
+                </div>
+                <div class="contact-row">
+                  <dt>Email</dt>
+                  <dd><a href="#" id="contact-email-link" class="inline-link"></a></dd>
+                </div>
+                <div class="contact-row">
+                  <dt>Instagram</dt>
+                  <dd>
+                    <a
+                      href="#"
+                      id="contact-instagram-link"
+                      class="inline-link"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    ></a>
+                  </dd>
+                </div>
+              </dl>
+
+              <div class="contact-actions">
+                <a
+                  href="#"
+                  id="btn-get-directions"
+                  class="btn btn-primary"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Get Directions
+                </a>
+                <a href="#" id="btn-call-now" class="btn btn-outline-light">Call Now</a>
+                <a
+                  href="#"
+                  id="btn-contact-whatsapp"
+                  class="btn btn-outline-light"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Chat on WhatsApp
+                </a>
+              </div>
+            </div>
+
+            <div class="contact-map reveal" id="contact-map-container"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION L: FINAL CALL TO ACTION -->
+      <section class="closing-cta section-black" id="closing-cta" data-header-section="dark">
+        <div class="closing-cta-media">
+          <img
+            src="./src/assets/images/hero_moonlit_interior_1797574199821.jpg"
+            alt="MoonLit Café evening glow"
+            loading="lazy"
+            referrerpolicy="no-referrer"
+          />
+          <div class="closing-cta-scrim" aria-hidden="true"></div>
+        </div>
+
+        <div class="container closing-cta-content reveal">
+          <p class="eyebrow">Where Every Moment Glows</p>
+          <h2 class="section-title section-title--light">Let the Evening Begin.</h2>
+          <p class="closing-cta-text">
+            Good coffee, beautiful moments, and a place that feels just right. We look forward to welcoming you.
+          </p>
+          <a href="#reserve" class="btn btn-primary">Reserve Your Table</a>
+        </div>
+      </section>
+    </main>
+
+    <!-- SECTION M: FOOTER -->
+    <footer class="site-footer section-black" data-header-section="dark">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <a href="#home" class="footer-logo-link" aria-label="MoonLit Café Back to Top">
+              <img
+                src="./assets/aistudio/image_fa6f9b02.png"
+                alt="MoonLit Café"
+                class="brand-logo brand-logo--dark-surface footer-logo"
+                width="140"
+                height="64"
+              />
+            </a>
+            <p class="footer-tagline">Where Every Moment Glows.</p>
+            <p class="footer-desc">
+              An intimate evening café crafted for artisanal coffee, freshly baked treats, and conversations worth lingering over.
+            </p>
+          </div>
+
+          <div class="footer-col">
+            <h3 class="footer-heading">Explore</h3>
+            <ul class="footer-links">
+              <li><a href="#home">Home</a></li>
+              <li><a href="#story">Our Story</a></li>
+              <li><a href="#experience">Experience</a></li>
+              <li><a href="#gallery">Gallery</a></li>
+              <li><a href="#reserve">Reserve a Table</a></li>
+              <li><a href="#contact">Contact</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h3 class="footer-heading">Menu</h3>
+            <ul class="footer-links">
+              <li><a href="#menu" data-footer-menu="Coffee">Coffee</a></li>
+              <li><a href="#menu" data-footer-menu="Non-Coffee">Non-Coffee</a></li>
+              <li><a href="#menu" data-footer-menu="Desserts">Desserts</a></li>
+              <li><a href="#menu" data-footer-menu="Snacks">Snacks</a></li>
+              <li><a href="#menu" data-footer-menu="Signature Specials">Signature Specials</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h3 class="footer-heading">Visit &amp; Connect</h3>
+            <p class="footer-contact-item" id="footer-address"></p>
+            <p class="footer-contact-item" id="footer-hours"></p>
+            <p class="footer-contact-item">
+              <a href="#" id="footer-phone-link"></a>
+            </p>
+            <div class="footer-social">
+              <a href="#" id="footer-instagram-link" target="_blank" rel="noopener noreferrer">Instagram</a>
+              <span aria-hidden="true">·</span>
+              <a href="#" id="footer-whatsapp-link" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p class="copyright" id="footer-copyright">© 2026 MoonLit Café. All Rights Reserved.</p>
+          <p class="footer-philosophy">Find Your Little Escape.</p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Gallery Lightbox Modal -->
+    <div
+      class="lightbox"
+      id="gallery-lightbox"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="lightbox-caption"
+      hidden
+    >
+      <div class="lightbox-backdrop" data-lightbox-close></div>
+      <div class="lightbox-content">
+        <button
+          type="button"
+          class="lightbox-close"
+          id="lightbox-close-btn"
+          aria-label="Close gallery viewer"
+        >
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+            <path d="M18 6L6 18M6 6l12 12" />
+          </svg>
+        </button>
+
+        <button
+          type="button"
+          class="lightbox-nav lightbox-nav--prev"
+          id="lightbox-prev-btn"
+          aria-label="Previous image"
+        >
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+            <path d="M15 18l-6-6 6-6" />
+          </svg>
+        </button>
+
+        <figure class="lightbox-figure">
+          <img src="" alt="" id="lightbox-image" class="lightbox-image" referrerpolicy="no-referrer" />
+          <figcaption class="lightbox-caption" id="lightbox-caption"></figcaption>
+        </figure>
+
+        <button
+          type="button"
+          class="lightbox-nav lightbox-nav--next"
+          id="lightbox-next-btn"
+          aria-label="Next image"
+        >
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+            <path d="M9 18l6-6-6-6" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Floating Quick Utilities -->
+    <div class="floating-utilities">
+      <button
+        type="button"
+        class="back-to-top"
+        id="back-to-top-btn"
+        aria-label="Back to top"
+        hidden
+      >
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true">
+          <path d="M12 19V5M5 12l7-7 7 7" />
+        </svg>
+      </button>
+
+      <a
+        href="#"
+        class="floating-whatsapp"
+        id="floating-whatsapp-btn"
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label="Chat with MoonLit Café on WhatsApp"
+      >
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true">
+          <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z" />
+        </svg>
+        <span class="floating-whatsapp-label">WhatsApp</span>
+      </a>
+    </div>
+
+    <script type="module" src="./js/script.js"></script>
+  </body>
+</html>

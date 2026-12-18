@@ -1,0 +1,6 @@
+{
+  "name": "MoonLit Café — Artisan Coffee & Evening Sanctuary",
+  "description": "Escape the ordinary at MoonLit Café. Enjoy crafted coffee, freshly baked desserts, warm evening ambience, and effortless WhatsApp table reservations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
